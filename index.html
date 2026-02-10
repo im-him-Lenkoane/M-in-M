@@ -1,0 +1,498 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#1e3a8a">
+    <meta name="description" content="M in M - Comprehensive mathematics learning platform for students from Grade 7 to university level">
+    <meta name="keywords" content="mathematics, learning, education, calculus, algebra, STEM">
+    <title>M in M - Morg in Maths</title>
+    
+    <!-- PWA Configuration -->
+    <link rel="manifest" href="manifest.json">
+    <link rel="icon" type="image/png" href="assets/icons/icon-192x192.png">
+    <link rel="apple-touch-icon" href="assets/icons/icon-192x192.png">
+    
+    <!-- Stylesheets -->
+    <link rel="stylesheet" href="css/styles.css">
+    <link rel="stylesheet" href="css/responsive.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-content">
+            <div class="logo">
+                <span class="logo-text">M in M</span>
+                <span class="logo-subtitle">(Morg in Maths)</span>
+            </div>
+            <ul class="nav-links">
+                <li><a href="index.html" class="nav-link active">Home</a></li>
+                <li><a href="about.html" class="nav-link">About</a></li>
+                <li><a href="admin/login.html" class="nav-link">Admin</a></li>
+            </ul>
+            <button class="mobile-menu-toggle" aria-label="Toggle menu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Main Container -->
+    <main class="container">
+        <!-- Landing Section -->
+        <section id="landing-section" class="landing-section">
+            <div class="hero">
+                <h1 class="hero-title">Welcome to M in M</h1>
+                <p class="hero-subtitle">Your Comprehensive Mathematics Learning Platform</p>
+                <p class="hero-description">
+                    Access quality educational resources from Grade 7 through advanced university mathematics
+                </p>
+            </div>
+
+            <!-- Dropdown Cards Container -->
+            <div class="dropdown-container">
+                <!-- Mathematics Dropdown Card -->
+                <div class="dropdown-card">
+                    <div class="card-header">
+                        <span class="card-icon">📐</span>
+                        <h2 class="card-title">Mathematics</h2>
+                        <p class="card-subtitle">University Level Courses</p>
+                    </div>
+                    
+                    <div class="dropdown-list">
+                        <!-- Algebra -->
+                        <div class="dropdown-item">
+                            <button class="dropdown-btn" data-subject="algebra">
+                                <span class="subject-name">Algebra</span>
+                                <span class="dropdown-arrow">▼</span>
+                            </button>
+                            <div class="dropdown-content">
+                                <button class="access-btn" onclick="loadSubject('algebra', 'mathematics')">
+                                    📚 Access Algebra
+                                </button>
+                            </div>
+                        </div>
+
+                        <!-- Calculus I -->
+                        <div class="dropdown-item">
+                            <button class="dropdown-btn" data-subject="calculus-1">
+                                <span class="subject-name">Calculus I</span>
+                                <span class="dropdown-arrow">▼</span>
+                            </button>
+                            <div class="dropdown-content">
+                                <button class="access-btn" onclick="loadSubject('calculus-1', 'mathematics')">
+                                    📚 Access Calculus I
+                                </button>
+                            </div>
+                        </div>
+
+                        <!-- Calculus II -->
+                        <div class="dropdown-item">
+                            <button class="dropdown-btn" data-subject="calculus-2">
+                                <span class="subject-name">Calculus II</span>
+                                <span class="dropdown-arrow">▼</span>
+                            </button>
+                            <div class="dropdown-content">
+                                <button class="access-btn" onclick="loadSubject('calculus-2', 'mathematics')">
+                                    📚 Access Calculus II
+                                </button>
+                            </div>
+                        </div>
+
+                        <!-- Calculus III -->
+                        <div class="dropdown-item">
+                            <button class="dropdown-btn" data-subject="calculus-3">
+                                <span class="subject-name">Calculus III</span>
+                                <span class="dropdown-arrow">▼</span>
+                            </button>
+                            <div class="dropdown-content">
+                                <button class="access-btn" onclick="loadSubject('calculus-3', 'mathematics')">
+                                    📚 Access Calculus III
+                                </button>
+                            </div>
+                        </div>
+
+                        <!-- Linear Algebra -->
+                        <div class="dropdown-item">
+                            <button class="dropdown-btn" data-subject="linear-algebra">
+                                <span class="subject-name">Linear Algebra</span>
+                                <span class="dropdown-arrow">▼</span>
+                            </button>
+                            <div class="dropdown-content">
+                                <button class="access-btn" onclick="loadSubject('linear-algebra', 'mathematics')">
+                                    📚 Access Linear Algebra
+                                </button>
+                            </div>
+                        </div>
+
+                        <!-- Differential Equations -->
+                        <div class="dropdown-item">
+                            <button class="dropdown-btn" data-subject="differential-equations">
+                                <span class="subject-name">Differential Equations</span>
+                                <span class="dropdown-arrow">▼</span>
+                            </button>
+                            <div class="dropdown-content">
+                                <button class="access-btn" onclick="loadSubject('differential-equations', 'mathematics')">
+                                    📚 Access Differential Equations
+                                </button>
+                            </div>
+                        </div>
+
+                        <!-- Numerical Analysis -->
+                        <div class="dropdown-item">
+                            <button class="dropdown-btn" data-subject="numerical-analysis">
+                                <span class="subject-name">Numerical Analysis</span>
+                                <span class="dropdown-arrow">▼</span>
+                            </button>
+                            <div class="dropdown-content">
+                                <button class="access-btn" onclick="loadSubject('numerical-analysis', 'mathematics')">
+                                    📚 Access Numerical Analysis
+                                </button>
+                            </div>
+                        </div>
+
+                        <!-- Topology -->
+                        <div class="dropdown-item">
+                            <button class="dropdown-btn" data-subject="topology">
+                                <span class="subject-name">Topology</span>
+                                <span class="dropdown-arrow">▼</span>
+                            </button>
+                            <div class="dropdown-content">
+                                <button class="access-btn" onclick="loadSubject('topology', 'mathematics')">
+                                    📚 Access Topology
+                                </button>
+                            </div>
+                        </div>
+
+                        <!-- Real Analysis -->
+                        <div class="dropdown-item">
+                            <button class="dropdown-btn" data-subject="real-analysis">
+                                <span class="subject-name">Real Analysis</span>
+                                <span class="dropdown-arrow">▼</span>
+                            </button>
+                            <div class="dropdown-content">
+                                <button class="access-btn" onclick="loadSubject('real-analysis', 'mathematics')">
+                                    📚 Access Real Analysis
+                                </button>
+                            </div>
+                        </div>
+
+                        <!-- Complex Analysis -->
+                        <div class="dropdown-item">
+                            <button class="dropdown-btn" data-subject="complex-analysis">
+                                <span class="subject-name">Complex Analysis</span>
+                                <span class="dropdown-arrow">▼</span>
+                            </button>
+                            <div class="dropdown-content">
+                                <button class="access-btn" onclick="loadSubject('complex-analysis', 'mathematics')">
+                                    📚 Access Complex Analysis
+                                </button>
+                            </div>
+                        </div>
+
+                        <!-- Abstract Algebra -->
+                        <div class="dropdown-item">
+                            <button class="dropdown-btn" data-subject="abstract-algebra">
+                                <span class="subject-name">Abstract Algebra</span>
+                                <span class="dropdown-arrow">▼</span>
+                            </button>
+                            <div class="dropdown-content">
+                                <button class="access-btn" onclick="loadSubject('abstract-algebra', 'mathematics')">
+                                    📚 Access Abstract Algebra
+                                </button>
+                            </div>
+                        </div>
+
+                        <!-- Discrete Mathematics -->
+                        <div class="dropdown-item">
+                            <button class="dropdown-btn" data-subject="discrete-mathematics">
+                                <span class="subject-name">Discrete Mathematics</span>
+                                <span class="dropdown-arrow">▼</span>
+                            </button>
+                            <div class="dropdown-content">
+                                <button class="access-btn" onclick="loadSubject('discrete-mathematics', 'mathematics')">
+                                    📚 Access Discrete Mathematics
+                                </button>
+                            </div>
+                        </div>
+
+                        <!-- Mathematical Statistics -->
+                        <div class="dropdown-item">
+                            <button class="dropdown-btn" data-subject="mathematical-statistics">
+                                <span class="subject-name">Mathematical Statistics</span>
+                                <span class="dropdown-arrow">▼</span>
+                            </button>
+                            <div class="dropdown-content">
+                                <button class="access-btn" onclick="loadSubject('mathematical-statistics', 'mathematics')">
+                                    📚 Access Mathematical Statistics
+                                </button>
+                            </div>
+                        </div>
+
+                        <!-- Mathematical Modelling -->
+                        <div class="dropdown-item">
+                            <button class="dropdown-btn" data-subject="mathematical-modelling">
+                                <span class="subject-name">Mathematical Modelling</span>
+                                <span class="dropdown-arrow">▼</span>
+                            </button>
+                            <div class="dropdown-content">
+                                <button class="access-btn" onclick="loadSubject('mathematical-modelling', 'mathematics')">
+                                    📚 Access Mathematical Modelling
+                                </button>
+                            </div>
+                        </div>
+
+                        <!-- Number Theory -->
+                        <div class="dropdown-item">
+                            <button class="dropdown-btn" data-subject="number-theory">
+                                <span class="subject-name">Number Theory</span>
+                                <span class="dropdown-arrow">▼</span>
+                            </button>
+                            <div class="dropdown-content">
+                                <button class="access-btn" onclick="loadSubject('number-theory', 'mathematics')">
+                                    📚 Access Number Theory
+                                </button>
+                            </div>
+                        </div>
+
+                        <!-- Graph Theory -->
+                        <div class="dropdown-item">
+                            <button class="dropdown-btn" data-subject="graph-theory">
+                                <span class="subject-name">Graph Theory</span>
+                                <span class="dropdown-arrow">▼</span>
+                            </button>
+                            <div class="dropdown-content">
+                                <button class="access-btn" onclick="loadSubject('graph-theory', 'mathematics')">
+                                    📚 Access Graph Theory
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- School Learners Dropdown Card -->
+                <div class="dropdown-card">
+                    <div class="card-header">
+                        <span class="card-icon">🎓</span>
+                        <h2 class="card-title">School Learners</h2>
+                        <p class="card-subtitle">Grades 7 - 12</p>
+                    </div>
+                    
+                    <div class="dropdown-list">
+                        <!-- Grade 7 -->
+                        <div class="dropdown-item">
+                            <button class="dropdown-btn" data-grade="7">
+                                <span class="subject-name">Grade 7</span>
+                                <span class="dropdown-arrow">▼</span>
+                            </button>
+                            <div class="dropdown-content">
+                                <button class="access-btn" onclick="loadSubject('grade7-mathematics', 'school')">
+                                    Mathematics
+                                </button>
+                                <button class="access-btn" onclick="loadSubject('grade7-natural-sciences', 'school')">
+                                    Natural Sciences
+                                </button>
+                                <button class="access-btn" onclick="loadSubject('grade7-technology', 'school')">
+                                    Technology
+                                </button>
+                            </div>
+                        </div>
+
+                        <!-- Grade 8 -->
+                        <div class="dropdown-item">
+                            <button class="dropdown-btn" data-grade="8">
+                                <span class="subject-name">Grade 8</span>
+                                <span class="dropdown-arrow">▼</span>
+                            </button>
+                            <div class="dropdown-content">
+                                <button class="access-btn" onclick="loadSubject('grade8-mathematics', 'school')">
+                                    Mathematics
+                                </button>
+                                <button class="access-btn" onclick="loadSubject('grade8-natural-sciences', 'school')">
+                                    Natural Sciences
+                                </button>
+                                <button class="access-btn" onclick="loadSubject('grade8-technology', 'school')">
+                                    Technology
+                                </button>
+                            </div>
+                        </div>
+
+                        <!-- Grade 9 -->
+                        <div class="dropdown-item">
+                            <button class="dropdown-btn" data-grade="9">
+                                <span class="subject-name">Grade 9</span>
+                                <span class="dropdown-arrow">▼</span>
+                            </button>
+                            <div class="dropdown-content">
+                                <button class="access-btn" onclick="loadSubject('grade9-mathematics', 'school')">
+                                    Mathematics
+                                </button>
+                                <button class="access-btn" onclick="loadSubject('grade9-natural-sciences', 'school')">
+                                    Natural Sciences
+                                </button>
+                                <button class="access-btn" onclick="loadSubject('grade9-technology', 'school')">
+                                    Technology
+                                </button>
+                            </div>
+                        </div>
+
+                        <!-- Grade 10 -->
+                        <div class="dropdown-item">
+                            <button class="dropdown-btn" data-grade="10">
+                                <span class="subject-name">Grade 10</span>
+                                <span class="dropdown-arrow">▼</span>
+                            </button>
+                            <div class="dropdown-content">
+                                <button class="access-btn" onclick="loadSubject('grade10-mathematics', 'school')">
+                                    Mathematics
+                                </button>
+                                <button class="access-btn" onclick="loadSubject('grade10-physical-sciences', 'school')">
+                                    Physical Sciences
+                                </button>
+                                <button class="access-btn" onclick="loadSubject('grade10-life-sciences', 'school')">
+                                    Life Sciences
+                                </button>
+                            </div>
+                        </div>
+
+                        <!-- Grade 11 -->
+                        <div class="dropdown-item">
+                            <button class="dropdown-btn" data-grade="11">
+                                <span class="subject-name">Grade 11</span>
+                                <span class="dropdown-arrow">▼</span>
+                            </button>
+                            <div class="dropdown-content">
+                                <button class="access-btn" onclick="loadSubject('grade11-mathematics', 'school')">
+                                    Mathematics
+                                </button>
+                                <button class="access-btn" onclick="loadSubject('grade11-physical-sciences', 'school')">
+                                    Physical Sciences
+                                </button>
+                                <button class="access-btn" onclick="loadSubject('grade11-life-sciences', 'school')">
+                                    Life Sciences
+                                </button>
+                            </div>
+                        </div>
+
+                        <!-- Grade 12 -->
+                        <div class="dropdown-item">
+                            <button class="dropdown-btn" data-grade="12">
+                                <span class="subject-name">Grade 12</span>
+                                <span class="dropdown-arrow">▼</span>
+                            </button>
+                            <div class="dropdown-content">
+                                <button class="access-btn" onclick="loadSubject('grade12-mathematics', 'school')">
+                                    Mathematics
+                                </button>
+                                <button class="access-btn" onclick="loadSubject('grade12-physical-sciences', 'school')">
+                                    Physical Sciences
+                                </button>
+                                <button class="access-btn" onclick="loadSubject('grade12-life-sciences', 'school')">
+                                    Life Sciences
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Subject Page (Hidden by default, shown dynamically) -->
+        <section id="subject-section" class="subject-section hidden">
+            <button class="back-btn" onclick="backToHome()">
+                ← Back to Home
+            </button>
+            
+            <div class="subject-header">
+                <h1 id="subject-title" class="subject-title">Subject Name</h1>
+                <p id="subject-description" class="subject-description">
+                    Explore comprehensive resources for this subject
+                </p>
+            </div>
+
+            <!-- Resources Grid -->
+            <div class="resources-grid">
+                <!-- Notes -->
+                <div class="resource-card" data-resource="notes">
+                    <div class="resource-icon">📝</div>
+                    <h3 class="resource-title">Notes</h3>
+                    <p class="resource-description">Study materials and lecture notes</p>
+                </div>
+
+                <!-- Practice Questions -->
+                <div class="resource-card" data-resource="practice">
+                    <div class="resource-icon">✏️</div>
+                    <h3 class="resource-title">Practice Questions</h3>
+                    <p class="resource-description">Test your understanding</p>
+                </div>
+
+                <!-- Past Exam Papers -->
+                <div class="resource-card" data-resource="exams">
+                    <div class="resource-icon">📄</div>
+                    <h3 class="resource-title">Past Exam Papers</h3>
+                    <p class="resource-description">Previous examination papers</p>
+                </div>
+
+                <!-- Interactive Quiz -->
+                <div class="resource-card" data-resource="quiz">
+                    <div class="resource-icon">🎯</div>
+                    <h3 class="resource-title">Interactive Quiz</h3>
+                    <p class="resource-description">Practice with instant feedback</p>
+                </div>
+
+                <!-- Flashcards -->
+                <div class="resource-card" data-resource="flashcards">
+                    <div class="resource-icon">🎴</div>
+                    <h3 class="resource-title">Flashcards</h3>
+                    <p class="resource-description">Quick revision cards</p>
+                </div>
+
+                <!-- Presentations -->
+                <div class="resource-card" data-resource="presentations">
+                    <div class="resource-icon">📊</div>
+                    <h3 class="resource-title">Presentations</h3>
+                    <p class="resource-description">PowerPoint slides</p>
+                </div>
+
+                <!-- Videos -->
+                <div class="resource-card" data-resource="videos">
+                    <div class="resource-icon">🎥</div>
+                    <h3 class="resource-title">Videos</h3>
+                    <p class="resource-description">Tutorial videos</p>
+                </div>
+
+                <!-- More Resources -->
+                <div class="resource-card" data-resource="more">
+                    <div class="resource-icon">📚</div>
+                    <h3 class="resource-title">More Resources</h3>
+                    <p class="resource-description">Additional learning materials</p>
+                </div>
+            </div>
+
+            <!-- Resource Content Container (Dynamic) -->
+            <div id="resource-content" class="resource-content hidden">
+                <button class="close-resource-btn" onclick="closeResource()">
+                    ✕ Close
+                </button>
+                <div id="resource-display"></div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-content">
+            <p>&copy; 2024 M in M - Morg in Maths. All rights reserved.</p>
+            <p>Empowering learners through quality mathematics education</p>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="js/app.js"></script>
+    <script src="js/subjects.js"></script>
+    <script src="js/quiz.js"></script>
+    <script src="js/flashcards.js"></script>
+    <script src="js/pdf-viewer.js"></script>
+</body>
+</html>
